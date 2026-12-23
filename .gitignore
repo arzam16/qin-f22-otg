@@ -1,0 +1,72 @@
+# Base: github/gitignore Android.gitignore
+# https://github.com/github/gitignore/blob/main/Android.gitignore
+
+# Gradle files
+.gradle/
+build/
+.kotlin/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Log/OS Files
+*.log
+
+# Android Studio generated files and folders
+captures/
+.externalNativeBuild/
+.cxx/
+*.aab
+*.apk
+output-metadata.json
+
+# IntelliJ
+*.iml
+.idea/
+misc.xml
+deploymentTargetDropDown.xml
+render.experimental.xml
+
+# Keystore files
+*.jks
+*.keystore
+
+# Google Services (e.g. APIs or Firebase)
+google-services.json
+
+# Android Profiling
+*.hprof
+
+# --- Project-specific rules: Qin F22 OTG ---
+
+# Cargo scratch outputs (Rust.gitignore fragment) and analyzer build products
+target/
+**/*.rs.bk
+rustc-ice-*.txt
+qin_otg_analyzer
+
+# Signing keys and credentials (never commit)
+keystore/
+*.p12
+*.p8
+*.pem
+*.pk8
+*.key
+
+# Packaged artifacts (never commit)
+*.apk.idsig
+*.apk.tmp.*
+*.idsig
+*.zip
+
+# Kernel modules: ignore compiled/patched .ko files, but keep the source template
+*.ko
+!*.ko.template
+
+# Device dumps and backups (never commit)
+backups/
+
+# Editor / OS noise
+*.swp
+*~
+.DS_Store

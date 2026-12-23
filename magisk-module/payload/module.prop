@@ -1,0 +1,6 @@
+id=qin_otg
+name=Qin F22 OTG Guard (Manual)
+version=v1.0.0
+versionCode=1
+author=Qin F22 OTG Project
+description=Manual USB OTG host control for Qin F22 (MT6739WA): direct in-tree custom-kernel backend or stock analyzer-patched ko-shim, safety guard against external power backfeed and device disconnect.

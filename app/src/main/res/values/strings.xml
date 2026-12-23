@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<resources>
+    <string name="app_name">Qin OTG</string>
+    <string name="tile_label">OTG</string>
+    <string name="tile_state_on">Host mode on</string>
+    <string name="tile_state_off">Host mode off</string>
+    <string name="tile_state_unknown">OTG unavailable</string>
+    <string name="tile_toggle_failed">OTG toggle failed</string>
+    <string name="tile_enabling_wait">Enabling OTG, please wait</string>
+    <string name="tile_disabling_wait">Disabling OTG, please wait</string>
+    <string name="tile_updating_wait">Updating OTG, please wait</string>
+    <string name="tile_busy">OTG update already in progress</string>
+</resources>

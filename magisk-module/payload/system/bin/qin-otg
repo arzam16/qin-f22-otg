@@ -1,0 +1,10 @@
+#!/system/bin/sh
+# SPDX-License-Identifier: MIT
+# qin-otg - Magisk module wrapper for Qin F22 OTG control.
+MODDIR="${QIN_OTG_MODDIR:-/data/adb/modules/qin_otg}"
+CLI="$MODDIR/bin/qin-otg-cli.sh"
+if [ ! -f "$CLI" ]; then
+	echo "qin-otg: module files not found at $MODDIR" >&2
+	exit 1
+fi
+exec sh "$CLI" "$@"
